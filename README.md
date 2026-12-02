@@ -121,4 +121,6 @@ If you use this dataset in your research, please cite our paper:
 
 ## License
 
-This dataset is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See [`LICENSE`](LICENSE) for details.
+## License
+
+This dataset is released under the MIT License. See [`LICENSE`](LICENSE) for details.
